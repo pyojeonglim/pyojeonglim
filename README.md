@@ -16,46 +16,109 @@
 
 ---
 
-## Featured Open Source
+<!-- ═══════════════════════════════════════════════════════════════════
+     대문 (Featured Spotlight) — 대표 레포 token-saver-skill
+     ═══════════════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <a href="https://github.com/pyojeonglim/kr-design-skills"><img src="https://raw.githubusercontent.com/pyojeonglim/kr-design-skills/main/examples/toss-clean-ui.png" width="31%" alt="toss-clean-ui preview: clean Korean fintech spending screen with ₩1,234,000 in tabular numerals and a 52px blue CTA" /></a>
-  <a href="https://github.com/pyojeonglim/kr-design-skills"><img src="https://raw.githubusercontent.com/pyojeonglim/kr-design-skills/main/examples/seongsu-pop-landing.png" width="31%" alt="seongsu-pop-landing preview: warm paper pop-up landing page with oversized Korean display type and hairline info bar" /></a>
-  <a href="https://github.com/pyojeonglim/kr-design-skills"><img src="https://raw.githubusercontent.com/pyojeonglim/kr-design-skills/main/examples/editorial-card-news.png" width="31%" alt="editorial-card-news preview: 4:5 Korean card-news slide on warm paper with neutral teal and amber accents" /></a>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" valign="top">
+      <h2>🪙 <a href="https://github.com/pyojeonglim/token-saver-skill">token-saver-skill</a></h2>
+      <p>
+        <strong>한국어·영어 AI 출력 토큰 40~70% 절감</strong><br/>
+        <sub>Answer-first <code>SKILL.md</code> for Claude Code · Codex · Cursor · OpenClaw — plus a zero-dependency benchmark CLI</sub>
+      </p>
+      <p>
+        <a href="https://github.com/pyojeonglim/token-saver-skill"><img src="https://img.shields.io/badge/est._tokens_--68.5%25_avg-0E6B63?style=for-the-badge" alt="Estimated tokens: -68.5% average" /></a>
+        <a href="https://github.com/pyojeonglim/token-saver-skill/tree/main/examples"><img src="https://img.shields.io/badge/bench-6%20pairs%20KO%2BEN-0E6B63?style=for-the-badge" alt="Benchmarked on 6 Korean + English example pairs" /></a>
+        <a href="https://github.com/pyojeonglim/token-saver-skill/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/token-saver-skill?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;labelColor=141414&amp;color=0E6B63" alt="GitHub Stars" /></a>
+        <a href="https://github.com/pyojeonglim/token-saver-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=for-the-badge" alt="License: MIT" /></a>
+      </p>
+      <p><code>npx skills add pyojeonglim/token-saver-skill</code></p>
+    </td>
+  </tr>
+</table>
 
-### [`pyojeonglim/kr-design-skills`](https://github.com/pyojeonglim/kr-design-skills)
+---
 
-> **Korean-inspired `DESIGN.md` systems & AI Design Engineering skills for Codex, Claude, and ChatGPT**
+<!-- ═══════════════════════════════════════════════════════════════════
+     2열 레포 박스 그리드 — 새 레포가 올라오면 아래 표(REPO-GRID)에
+     <tr>…</tr> 한 행(박스 2개)씩 추가하세요. 마지막 칸이 1개만 남으면
+     그 뒤에 <td width="50%" valign="top"></td> 를 붙여 정렬을 맞춥니다.
+     ═══════════════════════════════════════════════════════════════════ -->
 
-<p>
-  <a href="https://github.com/pyojeonglim/kr-design-skills/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT License" /></a>
-  <a href="https://github.com/pyojeonglim/kr-design-skills/tree/main/skills"><img src="https://img.shields.io/badge/Core%20Skills-3-141414?style=flat-square" alt="3 core skills" /></a>
-  <a href="https://github.com/pyojeonglim/kr-design-skills"><img src="https://img.shields.io/badge/Works%20with-Codex%20%C2%B7%20Claude%20%C2%B7%20ChatGPT-3182F6?style=flat-square" alt="Works with Codex, Claude, ChatGPT" /></a>
-</p>
+<h2 align="center">Open-Source AI Skills</h2>
 
-One command installs every skill in the repo into your coding agent:
-
-```bash
-npx skills add pyojeonglim/kr-design-skills
-```
-
-| Core skill | Type | What it gives your agent |
-|---|---|---|
-| [`toss-clean-ui`](https://github.com/pyojeonglim/kr-design-skills/tree/main/skills/toss-clean-ui) | `DESIGN.md` | Clean Korean fintech UI — white canvas, one `#3182F6` accent, Pretendard scale, tabular numerals, 52px mobile CTA |
-| [`editorial-card-news`](https://github.com/pyojeonglim/kr-design-skills/tree/main/skills/editorial-card-news) | `SKILL.md` | 1080×1350 Instagram card-news workflow — one message per slide, neutral editorial palette, Korean copy rules, pre-publish checklist |
-| [`seongsu-pop-landing`](https://github.com/pyojeonglim/kr-design-skills/tree/main/skills/seongsu-pop-landing) | `DESIGN.md` | Seongsu-style pop-up & launch landing pages — warm paper canvas, oversized Korean display type, hairline rules, mobile sticky CTA |
-
-**[→ Explore `kr-design-skills` on GitHub](https://github.com/pyojeonglim/kr-design-skills)** · If Korean UI helps your agents build better, a ⭐ helps more builders find it.
+<!-- REPO-GRID:START -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪙 <a href="https://github.com/pyojeonglim/token-saver-skill">token-saver-skill</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/token-saver-skill/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/token-saver-skill?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="token-saver-skill Stars" /></a>
+        <a href="https://github.com/pyojeonglim/token-saver-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/tokens---68.5%25_avg-0E6B63?style=flat" alt="Estimated tokens: -68.5% average" />
+      </p>
+      <p>한국어·영어 AI 출력 토큰 40~70% 절약 스킬 + 벤치마크 CLI</p>
+      <p><code>npx skills add pyojeonglim/token-saver-skill</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✍️ <a href="https://github.com/pyojeonglim/humanize-ai-writing">humanize-ai-writing</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/humanize-ai-writing/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/humanize-ai-writing?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="humanize-ai-writing Stars" /></a>
+        <a href="https://github.com/pyojeonglim/humanize-ai-writing/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/rules-63-C4502A?style=flat" alt="63 rules" />
+      </p>
+      <p>한·영 AI 문투·번역투 제거 63규칙 + 0~100점 린터 CLI</p>
+      <p><code>npx skills add pyojeonglim/humanize-ai-writing</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💚 <a href="https://github.com/pyojeonglim/naver-style-design-skill">naver-style-design-skill</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/naver-style-design-skill/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/naver-style-design-skill?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="naver-style-design-skill Stars" /></a>
+        <a href="https://github.com/pyojeonglim/naver-style-design-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/%2303A94D-%2300DE5A-03A94D?style=flat" alt="Naver signature green #03A94D and CTA #00DE5A" />
+      </p>
+      <p>스마트스토어·네이버페이 1:1 검증 디자인 시스템 + 린터</p>
+      <p><code>npx skills add pyojeonglim/naver-style-design-skill</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/pyojeonglim/kr-design-skills">kr-design-skills</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/kr-design-skills/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/kr-design-skills?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="kr-design-skills Stars" /></a>
+        <a href="https://github.com/pyojeonglim/kr-design-skills/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-8-C4502A?style=flat" alt="8 skills" />
+      </p>
+      <p>토스·성수·인스타 등 한국형 UI 디자인 스킬 8종 + 린터</p>
+      <p><code>npx skills add pyojeonglim/kr-design-skills</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/pyojeonglim/ai-dev-workflow-ko">ai-dev-workflow-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/ai-dev-workflow-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/ai-dev-workflow-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="ai-dev-workflow-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/ai-dev-workflow-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-15-C4502A?style=flat" alt="15 skills" />
+      </p>
+      <p>AI가 스펙·계획·테스트까지 짜는 개발 워크플로우 (원본: <a href="https://github.com/obra/superpowers">obra/superpowers</a>, MIT)</p>
+      <p><code>/plugin marketplace add pyojeonglim/ai-dev-workflow-ko</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+<!-- REPO-GRID:END -->
 
 ---
 
 ### Focus & Building
 
-- **Design Engineering** — Accessible UI components, AI interaction patterns, and design-to-code workflows
-- **Open Source** — [`kr-design-skills`](https://github.com/pyojeonglim/kr-design-skills): Korean `DESIGN.md` systems & AI Design Engineering skills
-- **AI Research & Healthcare** — Applied AI usability and human-machine interaction
-- **AI Curation & Content** — `AI한입 | 오늘의 발견` ([@ai_impyojeong](https://x.com/ai_impyojeong)): translating fast-moving AI research into practical workflows
+- **Design Engineering** — Accessible Korean UI systems & design-to-code workflows
+- **Open-Source AI Skills** — [`token-saver-skill`](https://github.com/pyojeonglim/token-saver-skill) · [`humanize-ai-writing`](https://github.com/pyojeonglim/humanize-ai-writing) · [`naver-style-design-skill`](https://github.com/pyojeonglim/naver-style-design-skill) · [`kr-design-skills`](https://github.com/pyojeonglim/kr-design-skills)
+- **AI Research & Healthcare** — Applied AI usability at Dr.K Healthcare
+- **AI Curation** — `AI한입 | 오늘의 발견` ([@ai_impyojeong](https://x.com/ai_impyojeong))
 
 ---
 
