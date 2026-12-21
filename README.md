@@ -106,7 +106,16 @@
       <p>AI가 스펙·계획·테스트까지 짜는 개발 워크플로우 (원본: <a href="https://github.com/obra/superpowers">obra/superpowers</a>, MIT)</p>
       <p><code>/plugin marketplace add pyojeonglim/ai-dev-workflow-ko</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🧰 <a href="https://github.com/pyojeonglim/pro-dev-skills-ko">pro-dev-skills-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/pro-dev-skills-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/pro-dev-skills-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="pro-dev-skills-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/pro-dev-skills-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-27-C4502A?style=flat" alt="27 skills" />
+      </p>
+      <p>진짜 엔지니어를 위한 AI 개발 스킬 — 되묻기→스펙→티켓→TDD 구현→2축 리뷰→PR 27개 (원본: <a href="https://github.com/mattpocock/skills">mattpocock/skills</a>, MIT)</p>
+      <p><code>npx skills@latest add pyojeonglim/pro-dev-skills-ko -a &lt;agent&gt;</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
