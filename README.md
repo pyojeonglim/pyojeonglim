@@ -128,7 +128,16 @@
       <p>AI가 꼭 필요한 코드만 남기는 미니멀 개발 모드 — 코드 -53%·시간 -41%·토큰 -45% (원본: <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a>, MIT)</p>
       <p><code>npx skills@latest add pyojeonglim/ai-code-diet-ko -a &lt;agent&gt;</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🔎 <a href="https://github.com/pyojeonglim/sns-30day-research-ko">sns-30day-research-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/sns-30day-research-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/sns-30day-research-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="sns-30day-research-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/sns-30day-research-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/sources-15+-C4502A?style=flat" alt="15+ sources" />
+      </p>
+      <p>지난 30일 사람들의 실제 반응을 점수화해 브리핑하는 SNS 조사 스킬 (원본: <a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>, MIT)</p>
+      <p><code>npx skills@latest add pyojeonglim/sns-30day-research-ko -a &lt;agent&gt;</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
