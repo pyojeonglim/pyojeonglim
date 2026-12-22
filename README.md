@@ -150,7 +150,16 @@
       <p>AI가 짠 코드도 믿고 출시하는 법 — 기획 리뷰·/review·/qa·/gstack-ship PR까지 (원본: <a href="https://github.com/garrytan/gstack">garrytan/gstack</a>, MIT)</p>
       <p><code>git clone --depth 1 https://github.com/pyojeonglim/ai-product-team-ko.git ~/.claude/skills/gstack &amp;&amp; cd ~/.claude/skills/gstack &amp;&amp; ./setup</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://github.com/pyojeonglim/ui-motion-polish-ko">ui-motion-polish-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/ui-motion-polish-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/ui-motion-polish-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="ui-motion-polish-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/ui-motion-polish-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-23-C4502A?style=flat" alt="23 skills" />
+      </p>
+      <p>AI가 만든 UI를 프로처럼 다듬는 애니메이션·디자인 스킬 — 이징·스프링·제스처·접근성 리뷰 (원본: <a href="https://github.com/emilkowalski/skills">emilkowalski/skills</a>, MIT)</p>
+      <p><code>npx skills@latest add pyojeonglim/ui-motion-polish-ko -a &lt;agent&gt;</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
