@@ -172,7 +172,16 @@
       <p>스펙→계획→구현→테스트→리뷰→배포 26개 엔지니어링 스킬 + 10개 명령 (원본: <a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a>, MIT)</p>
       <p><code>npx skills add pyojeonglim/spec-to-ship-ko</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>📐 <a href="https://github.com/pyojeonglim/diagram-design-ko">diagram-design-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/diagram-design-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/diagram-design-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="diagram-design-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/diagram-design-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/diagrams-54-C4502A?style=flat" alt="54 diagrams" />
+      </p>
+      <p>브랜드에 맞는 편집 디자인 다이어그램 54종을 HTML·SVG 한 장으로 — draw.io·Mermaid 가져오기·PNG 내보내기 (원본: <a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/diagram-design-ko</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
