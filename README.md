@@ -161,6 +161,19 @@
       <p><code>npx skills@latest add pyojeonglim/ui-motion-polish-ko -a &lt;agent&gt;</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛠️ <a href="https://github.com/pyojeonglim/spec-to-ship-ko">spec-to-ship-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/spec-to-ship-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/spec-to-ship-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="spec-to-ship-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/spec-to-ship-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-26-C4502A?style=flat" alt="26 skills" />
+      </p>
+      <p>스펙→계획→구현→테스트→리뷰→배포 26개 엔지니어링 스킬 + 10개 명령 (원본: <a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/spec-to-ship-ko</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 <!-- REPO-GRID:END -->
 
