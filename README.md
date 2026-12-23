@@ -183,6 +183,19 @@
       <p><code>npx skills add pyojeonglim/diagram-design-ko</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/pyojeonglim/ai-marketing-skills-ko">ai-marketing-skills-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/ai-marketing-skills-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/ai-marketing-skills-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="ai-marketing-skills-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/ai-marketing-skills-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-53-C4502A?style=flat" alt="53 skills" />
+      </p>
+      <p>AI 에이전트를 마케팅 팀으로 — 전환·카피·SEO·광고·소셜·가격·제휴 53개 마케팅 스킬 (원본: <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/ai-marketing-skills-ko --all</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 <!-- REPO-GRID:END -->
 
