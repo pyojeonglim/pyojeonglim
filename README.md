@@ -194,7 +194,16 @@
       <p>AI 에이전트를 마케팅 팀으로 — 전환·카피·SEO·광고·소셜·가격·제휴 53개 마케팅 스킬 (원본: <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a>, MIT)</p>
       <p><code>npx skills add pyojeonglim/ai-marketing-skills-ko --all</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🗂️ <a href="https://github.com/pyojeonglim/obsidian-skills-ko">obsidian-skills-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/obsidian-skills-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/obsidian-skills-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="obsidian-skills-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/obsidian-skills-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-7-C4502A?style=flat" alt="7 skills" />
+      </p>
+      <p>Obsidian 공식 AI 에이전트 스킬 7종 — 마크다운·Bases·캔버스·CLI·Headless·Defuddle·Knap (원본: <a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/obsidian-skills-ko</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
