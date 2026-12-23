@@ -205,6 +205,19 @@
       <p><code>npx skills add pyojeonglim/obsidian-skills-ko</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/pyojeonglim/ai-agent-plugins-ko">ai-agent-plugins-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/ai-agent-plugins-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/ai-agent-plugins-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="ai-agent-plugins-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/ai-agent-plugins-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/plugins-93-C4502A?style=flat" alt="93 plugins" />
+      </p>
+      <p>AI 코딩 도구를 풀 개발팀으로 — 93개 플러그인·199개 에이전트·185개 스킬 (원본: <a href="https://github.com/wshobson/agents">wshobson/agents</a>, MIT)</p>
+      <p><code>/plugin marketplace add pyojeonglim/ai-agent-plugins-ko</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 <!-- REPO-GRID:END -->
 
