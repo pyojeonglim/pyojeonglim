@@ -282,7 +282,16 @@
       <p>만든 프로젝트를 15–25초 런치 영상으로 — 스토리보드·모션·음악·포스터·공유 문구까지 (원본: <a href="https://github.com/latent-spaces/brag">latent-spaces/brag</a>, MIT)</p>
       <p><code>npx skills add pyojeonglim/launch-video-skill-ko --skill brag</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🐘 <a href="https://github.com/pyojeonglim/ai-design-review-ko">ai-design-review-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/ai-design-review-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/ai-design-review-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="ai-design-review-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/ai-design-review-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-171512?style=flat" alt="Apache-2.0 License" /></a>
+        <img src="https://img.shields.io/badge/skills-9-C4502A?style=flat" alt="9 skills" />
+      </p>
+      <p>AI가 쓴 설계 문서를 코끼리처럼 짓고 금붕어처럼 리뷰 — 5단계 멀티에이전트 설계 리뷰 9개 스킬 (원본: <a href="https://github.com/google/elephant-goldfish-model">google/elephant-goldfish-model</a>, Apache-2.0)</p>
+      <p><code>/plugin marketplace add pyojeonglim/ai-design-review-ko</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
