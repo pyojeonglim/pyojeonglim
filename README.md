@@ -238,7 +238,16 @@
       <p>Google Stitch UI 디자인을 React·앱·Remotion 영상으로 — 디자인 생성·코드 변환·DESIGN.md 16개 스킬 (원본: <a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a>, Apache-2.0)</p>
       <p><code>npx skills add pyojeonglim/stitch-design-skills-ko --skill '*'</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🎛️ <a href="https://github.com/pyojeonglim/interface-skills-ko">interface-skills-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/interface-skills-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/interface-skills-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="interface-skills-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/interface-skills-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-17-C4502A?style=flat" alt="17 skills" />
+      </p>
+      <p>AI가 만든 UI를 프로 수준으로 — 접근성·레이아웃·모션·타이포·컬러·UX 라이팅 17개 인터페이스 스킬 (원본: <a href="https://github.com/jakubkrehel/skills">jakubkrehel/skills</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/interface-skills-ko</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
