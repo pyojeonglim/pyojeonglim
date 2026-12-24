@@ -260,7 +260,16 @@
       <p>어떤 AI 도구든 통하는 프롬프트를 써 주는 스킬 — 30+ 도구 프로필·14개 템플릿·37개 실패 패턴 (원본: <a href="https://github.com/nidhinjs/prompt-master">nidhinjs/prompt-master</a>, MIT)</p>
       <p><code>npx skills add pyojeonglim/prompt-master-ko</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>💼 <a href="https://github.com/pyojeonglim/linkedin-content-skills-ko">linkedin-content-skills-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/linkedin-content-skills-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/linkedin-content-skills-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="linkedin-content-skills-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/linkedin-content-skills-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-12-C4502A?style=flat" alt="12 skills" />
+      </p>
+      <p>LinkedIn 글·댓글·답글을 사람처럼 써 주는 12개 스킬 — 바이럴 훅 20개 공식·AI 티 제거·주간 콘텐츠 계획 (원본: <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/linkedin-content-skills-ko</code></p>
+    </td>
   </tr>
 </table>
 <!-- REPO-GRID:END -->
