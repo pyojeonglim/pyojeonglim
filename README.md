@@ -271,6 +271,19 @@
       <p><code>npx skills add pyojeonglim/linkedin-content-skills-ko</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/pyojeonglim/launch-video-skill-ko">launch-video-skill-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/launch-video-skill-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/launch-video-skill-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="launch-video-skill-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/launch-video-skill-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/skills-2-C4502A?style=flat" alt="2 skills" />
+      </p>
+      <p>만든 프로젝트를 15–25초 런치 영상으로 — 스토리보드·모션·음악·포스터·공유 문구까지 (원본: <a href="https://github.com/latent-spaces/brag">latent-spaces/brag</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/launch-video-skill-ko --skill brag</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 <!-- REPO-GRID:END -->
 
