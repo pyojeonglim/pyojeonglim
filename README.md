@@ -249,6 +249,19 @@
       <p><code>npx skills add pyojeonglim/interface-skills-ko</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/pyojeonglim/prompt-master-ko">prompt-master-ko</a></h3>
+      <p>
+        <a href="https://github.com/pyojeonglim/prompt-master-ko/stargazers"><img src="https://img.shields.io/github/stars/pyojeonglim/prompt-master-ko?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;color=0E6B63" alt="prompt-master-ko Stars" /></a>
+        <a href="https://github.com/pyojeonglim/prompt-master-ko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-171512?style=flat" alt="MIT License" /></a>
+        <img src="https://img.shields.io/badge/tools-30%2B-C4502A?style=flat" alt="30+ AI tools" />
+      </p>
+      <p>어떤 AI 도구든 통하는 프롬프트를 써 주는 스킬 — 30+ 도구 프로필·14개 템플릿·37개 실패 패턴 (원본: <a href="https://github.com/nidhinjs/prompt-master">nidhinjs/prompt-master</a>, MIT)</p>
+      <p><code>npx skills add pyojeonglim/prompt-master-ko</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 <!-- REPO-GRID:END -->
 
